@@ -26,7 +26,7 @@ function reviewAlertState(){
  const ws=new Date(n);ws.setDate(n.getDate()-((n.getDay()+6)%7));ws.setHours(0,0,0,0);
  const we=new Date(ws);we.setDate(ws.getDate()+6);
  const weeklyDone=data.reviews.some(x=>{const t=new Date((x.date||'')+'T12:00:00');return t>=ws&&t<=we;});
- return {daily:(n.getHours()>21||(n.getHours()===21&&n.getMinutes()>=30))&&!dailyDone,weekly:n.getDay()===0&&n.getHours()>=19&&!weeklyDone};
+ return {daily:(n.getHours()>21||(n.getHours()===21&&n.getMinutes()>=30))&&!dailyDone,weekly:(n.getDay()===0&&n.getHours()>=19||n.getDay()>=1)&&!weeklyDone};
 }
 function reviewAlertMarkup(){
  const s=reviewAlertState(),a=[];
