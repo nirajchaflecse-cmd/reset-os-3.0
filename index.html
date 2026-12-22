@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10131b"><title>RESET OS 3.0</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><div><p class="eyebrow">PERSONAL COMMAND CENTRE</p><h1>RESET <span>OS</span> <small>3.0</small></h1></div><div id="sessionBadge" class="muted">Not signed in</div></header>
+    <section id="authPanel" class="panel auth-panel">
+      <p class="eyebrow">YOUR SPACE. YOUR RULES.</p><h2>Sign in to your system.</h2><p class="muted">Create an account or sign in to access your private workspace across devices.</p>
+      <form id="authForm"><label>Email<input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label>Password<input id="password" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters"></label><div class="actions"><button type="submit" id="loginBtn">Sign in</button><button type="button" class="secondary" id="signupBtn">Create account</button></div></form>
+      <button type="button" class="link" id="resetBtn">Forgot password?</button><p id="authMessage" class="message" aria-live="polite"></p>
+    </section>
+    <section id="appPanel" hidden>
+      <div class="welcome"><div><p class="eyebrow">OVERVIEW</p><h2>Your reset starts here.</h2><p class="muted" id="userEmail"></p></div><button id="logoutBtn" class="secondary">Sign out</button></div>
+      <div class="grid"><article class="tile"><span>01</span><h3>Daily planner</h3><p>Plan the day and capture progress.</p></article><article class="tile"><span>02</span><h3>Trading journal</h3><p>Record decisions, risk and outcomes.</p></article><article class="tile"><span>03</span><h3>Fitness</h3><p>Track workouts and consistency.</p></article><article class="tile"><span>04</span><h3>Business CRM</h3><p>Manage leads and follow-ups.</p></article><article class="tile"><span>05</span><h3>Finance</h3><p>Track income and expenses.</p></article><article class="tile"><span>06</span><h3>Habits & reviews</h3><p>Build habits and review each week.</p></article></div>
+      <div class="panel"><h3>Cloud connection</h3><p class="muted">Authentication is connected. Next we will connect and test each module against your seven secured database tables.</p><div id="cloudStatus" class="status">Checking session…</div></div>
+    </section>
+    <footer>RESET OS 3.0 · PRIVATE BY DESIGN</footer>
+  </main>
+</body></html>
